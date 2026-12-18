@@ -1,0 +1,164 @@
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page styling with gradient background */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #d000ff, #00c6e8);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Login Card with rounded corners */
+.login-container {
+    width: 360px;
+    background: white;
+    padding: 35px;
+    text-align: center;
+
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+h2 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 35px;
+    color: #333;
+}
+
+/* Input groups */
+.input-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    font-size: 10px;
+    color: #555;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding: 8px 4px;
+}
+
+.input-box i {
+    color: #aaa;
+    font-size: 13px;
+    margin-right: 12px;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+}
+
+/* Forgot password */
+.forgot {
+    text-align: right;
+    margin-top: -8px;
+    margin-bottom: 20px;
+}
+
+.forgot a {
+    font-size: 10px;
+    text-decoration: none;
+    color: #777;
+}
+
+/* Login Button */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+
+    background: linear-gradient(to right, #20d5ce, #e000ff);
+
+    color: white;
+    font-size: 11px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Signup text */
+.signup-text {
+    font-size: 10px;
+    color: #777;
+    margin-top: 25px;
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.social-icons a {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.facebook {
+    background: #3b5998;
+}
+
+.twitter {
+    background: #1da1f2;
+}
+
+.google {
+    background: #db4437;
+}
+
+/* Bottom Signup */
+.bottom-signup {
+    margin-top: 65px;
+}
+
+.bottom-signup p {
+    font-size: 10px;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.bottom-signup a {
+    font-size: 10px;
+    text-decoration: none;
+    color: #555;
+}
+
+/* Responsive design */
+@media (max-width: 400px) {
+    .login-container {
+        width: 90%;
+        padding: 25px;
+    }
+}

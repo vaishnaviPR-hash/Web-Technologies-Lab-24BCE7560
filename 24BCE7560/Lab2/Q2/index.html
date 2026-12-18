@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+          rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Center the form using div -->
+    <div class="form-container">
+
+        <form>
+
+            <h2>Create Account</h2>
+
+            <div class="form-body">
+
+                <!-- First Name and Last Name -->
+                <div class="row">
+
+                    <div class="field">
+                        <label>First name *</label>
+                        <input type="text"
+                               placeholder="enter your first name"
+                               required>
+                    </div>
+
+                    <div class="field">
+                        <label>Last name</label>
+                        <input type="text"
+                               placeholder="enter your last name">
+                    </div>
+
+                </div>
+
+                <!-- Email -->
+                <div class="field full-width">
+                    <label>Email*</label>
+                    <input type="email"
+                           placeholder="enter your email"
+                           required>
+                </div>
+
+                <!-- Password and Confirm Password -->
+                <div class="row">
+
+                    <div class="field">
+                        <label>Password *</label>
+                        <input type="password"
+                               placeholder="enter your password"
+                               required>
+                    </div>
+
+                    <div class="field">
+                        <label>Confirm Password *</label>
+                        <input type="password"
+                               placeholder="enter your password again"
+                               required>
+                    </div>
+
+                </div>
+
+                <!-- Gender and Hobbies -->
+                <div class="row">
+
+                    <div class="field">
+                        <label>Gender:</label>
+
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="gender" value="male">
+                                Male
+                            </label>
+
+                            <label>
+                                <input type="radio" name="gender" value="female">
+                                Female
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label>Hobbies</label>
+
+                        <div class="options">
+                            <label>
+                                <input type="checkbox" name="hobby" value="music">
+                                Music
+                            </label>
+
+                            <label>
+                                <input type="checkbox" name="hobby" value="sports">
+                                Sports
+                            </label>
+
+                            <label>
+                                <input type="checkbox" name="hobby" value="travel">
+                                Travel
+                            </label>
+
+                            <label>
+                                <input type="checkbox" name="hobby" value="movies">
+                                Movies
+                            </label>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Income Source and Income Range -->
+                <div class="row">
+
+                    <div class="field">
+                        <label>Source of Income</label>
+
+                        <select name="income-source">
+                            <option>Employed</option>
+                            <option>Self-Employed</option>
+                            <option>Business</option>
+                            <option>Student</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>Income</label>
+
+                        <div class="income-row">
+                            <input type="range"
+                                   min="0"
+                                   max="100"
+                                   value="20">
+
+                            <span class="income-value">20K</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Profile Picture and Age -->
+                <div class="row">
+
+                    <div class="field">
+                        <label>Upload Profile Picture</label>
+                        <input type="file" accept="image/*">
+                    </div>
+
+                    <div class="field">
+                        <label>Age</label>
+                        <input type="number" value="18" min="1">
+                    </div>
+
+                </div>
+
+                <!-- Bio -->
+                <div class="field full-width">
+                    <label>Bio</label>
+                    <textarea rows="4"></textarea>
+                </div>
+
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-footer">
+                <button type="submit">Create</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
